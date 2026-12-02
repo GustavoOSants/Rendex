@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 const detalhes = document.querySelectorAll("details");
+=======
+const detalhes = document.querySelectorAll(
+    ".first-toggle-list details, .second-toggle-list details"
+);
+>>>>>>> release-1.0.0
 
 detalhes.forEach((item) => {
     const seta = item.querySelector("summary svg");
